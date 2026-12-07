@@ -179,4 +179,12 @@ Flyway automatically applies database migrations during startup.
 
 Spring AOP uses proxies to intercept method invocations. Consequently, self-invocation within the same class does not pass through the Spring proxy and will not trigger the corresponding advice.
 
+## SonarCloud Integration
+
+SonarCloud Project Link : https://sonarcloud.io/project/overview?id=prtkcse_crosscut-spring-aop
+
+SonarCloud Project Screenshot :
+
+<img width="943" height="466" alt="image" src="https://github.com/user-attachments/assets/09c915ee-3afa-436b-813e-2e3a07586fca" />
+
 
